@@ -5,7 +5,6 @@ import {
   Bell,
   BrainCircuit,
   Building2,
-  CheckCircle2,
   ChevronRight,
   ClipboardList,
   Cloud,

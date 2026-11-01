@@ -32,7 +32,8 @@ def create_app():
 
     app.config.from_object(Config)
 
-    CORS(app)
+    CORS(app, origins=Config.FRONTEND_URL)
+
 
     db.init_app(app)
     migrate.init_app(app, db)

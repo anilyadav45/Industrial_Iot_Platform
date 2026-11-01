@@ -6,7 +6,6 @@ import {
   CheckCircle2,
   Clock,
   Cpu,
-  Eye,
   RefreshCw,
   ShieldAlert,
 } from "lucide-react";

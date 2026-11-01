@@ -6,7 +6,6 @@ import {
   RefreshCw,
   Server,
   Sparkles,
-  XCircle,
 } from "lucide-react";
 
 import {

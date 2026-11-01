@@ -27,24 +27,6 @@ import Factories from "./pages/admin/Factories";
 import ProductionLines from "./pages/admin/ProductionLines";
 
 
-function ComingSoon({ title }: { title: string }) {
-  return (
-    <div className="bg-white rounded-2xl border border-slate-200 p-10 shadow-sm">
-      <p className="text-xs uppercase tracking-wider text-blue-600 font-semibold">
-        Industrial IQ
-      </p>
-
-      <h1 className="text-2xl font-bold text-slate-900 mt-2">
-        {title}
-      </h1>
-
-      <p className="text-slate-500 mt-2">
-        This module is coming next.
-      </p>
-    </div>
-  );
-}
-
 function App() {
   return (
     <BrowserRouter>

@@ -39,7 +39,7 @@ Organization
 - Threshold-based alerts
 
 ### Machine Learning
-
+machine learning used
 Uses industrial features including:
 
 - Air Temperature

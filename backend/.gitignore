@@ -1,0 +1,2 @@
+# Ignore one-time admin creation script
+create_admin.py

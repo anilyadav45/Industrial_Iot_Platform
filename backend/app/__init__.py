@@ -32,7 +32,17 @@ def create_app():
 
     app.config.from_object(Config)
 
-    CORS(app, origins=Config.FRONTEND_URL)
+    allowed_origins = [
+        origin.strip().rstrip("/")
+        for origin in Config.FRONTEND_URL.split(",")
+        if origin.strip()
+    ]
+
+    CORS(
+        app,
+        origins=allowed_origins,
+        supports_credentials=True
+    )
 
 
     db.init_app(app)

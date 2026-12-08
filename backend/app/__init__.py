@@ -33,15 +33,20 @@ def create_app():
     app.config.from_object(Config)
 
     allowed_origins = [
-        origin.strip().rstrip("/")
-        for origin in Config.FRONTEND_URL.split(",")
-        if origin.strip()
+        "http://localhost:5173",
+        "https://industrial-iot-management.vercel.app",
     ]
 
     CORS(
         app,
-        origins=allowed_origins,
-        supports_credentials=True
+        resources={
+            r"/api/*": {
+                "origins": allowed_origins,
+                "methods": ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+                "allow_headers": ["Content-Type", "Authorization"],
+            }
+        },
+        supports_credentials=True,
     )
 
 
